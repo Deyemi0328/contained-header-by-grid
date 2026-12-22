@@ -1,0 +1,644 @@
+<Doctype html>
+    <html lang="en">
+        <head>
+            <title>
+                Gridlayout for Header
+            </title>
+            <meta http-equiv="X-UA-Compatible" content="IE=edge">
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width" initial-scale="1.0">
+            <style>
+                * {
+                    box-sizing:border-box;
+                }
+                ::selection {
+                    color:white;
+                    background-color:black;
+                }
+                /*our body included header segment*/
+                .body-container {
+                    background-image:url("imgs/fried 9.jpg");
+                    background-position:center;
+                    background-size:cover;
+                    background-attachment:fixed;
+                    background-repeat:no-repeat;
+                    width:100%;
+                    height:700px;
+                }
+                header {
+                    background-color:rgb(85, 83, 83);
+                    border-radius:30px;
+                    position:absolute;
+                    top:20px;
+                    width:90%;
+                    margin-left:60px;
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    border:1px solid whitesmoke;
+                    padding:8px 10px;
+                    opacity:0.92;
+                }
+                nav {
+                    padding:4px 8px;
+                }
+                nav a {
+                    text-decoration:none;
+                    color:white;
+                    font-family:Verdana, Geneva, Tahoma, sans-serif;
+                    font-size:14px;
+                    margin-left:35px;
+                    transition:color 0.74s ease-out;
+                }
+                a:hover {
+                    color:black;
+                }
+                button {
+                    background-color:white;
+                    color:black;
+                    padding:4px;
+                    border-radius:30px;
+                    border:none;
+                    cursor:pointer;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:background-color,color, padding, 0.74s ease-in;
+                    width:120px;
+                }
+                #design-bttn {
+                    width:120px;
+                    background-color:black;
+                    opacity:0.5;
+                    color:white;
+                    padding:4px;
+                    border-radius:30px;
+                    border:none;
+                    cursor:pointer;
+                    margin-left:10px;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:color, padding, 0.78s ease-in;
+                }
+                #design-bttn:hover {
+                    color:black;
+                    background-color:white;
+                }
+                button:hover {
+                    background-color:black;
+                    color:whitesmoke;
+                }
+                #logo-img {
+                    width:30px;
+                    margin-left:15px;
+                    cursor:pointer;
+                }
+                /*new segment container*/
+                .flex-container {
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    position:absolute;
+                    top:30%;
+                    width:95%;
+                }
+                .flex-item {
+                    flex:1;
+                    padding:0px 10px
+                }
+                .small-pic {
+                    background-color:rgb(92, 89, 89);
+                    width:180px;
+                    height:190px;
+                    border:1px solid white;
+                    border-radius:8px;
+                    opacity:1;
+                }
+                .card-img {
+                    width:178px;
+                    height:120px;
+                    object-fit:cover;
+                    border-radius:8px;
+                }
+                .label-text {
+                    padding:10px;
+                    font-family:serif;
+                    font-size:12px;
+                    color:black;
+                }
+                h1 {
+                    font-family:Verdana, Geneva, Tahoma, sans-serif;
+                    font-size:35px;
+                    font-weight:bolder;
+                    color:white;
+                    padding:20px;
+                }
+                #design-text {
+                    font-family:Arial, Helvetica, sans-serif;
+                    font-size:14px;
+                    color:white;
+                    margin-top:50px;
+                    padding:10px;
+                }
+                /*our social links*/
+                .social-container {
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    padding:30px 10px;
+                    background-color:whitesmoke;
+                }
+                .social-container a {
+                    text-decoration:none;
+                }
+                .social-id {
+                    height:30px;
+                    box-shadow:2px 2px 2px 0px black;
+                }
+                /*our dishes showcasing segment*/
+                .marketing-post {
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    background-color:white;
+                }
+                .each-post {
+                    flex:1;
+                }
+                #Abk-swallow {
+                    background-image:url("imgs/fired 3.jpg");
+                    background-position:center;
+                    background-repeat:no-repeat;
+                    background-attachment:scroll;
+                    background-size:cover;
+                    height:600px;
+                    border-radius:6px;
+                    box-shadow:0px 6px whitesmoke;
+                    margin:20px;
+                }
+                .long-text {
+                    padding:10px;
+                }
+                #Skl-swallow {
+                    background-image:url("imgs/fried 6.jpg");
+                    background-position:center;
+                    background-repeat:no-repeat;
+                    background-attachment:scroll;
+                    background-size:cover;
+                    height:300px;
+                    border-radius:6px;
+                    box-shadow:0px 6px whitesmoke;
+                    margin:20px;
+                }
+                .inside-epost {
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                }
+                .e-post1 {
+                    flex:1;
+                    background-image:url("imgs/fried 15.jpg");
+                    background-position:center;
+                    background-repeat:no-repeat;
+                    background-attachment:scroll;
+                    background-size:cover;
+                    height:250px;
+                    border-radius:6px;
+                    box-shadow:0px 6px whitesmoke;
+                    margin:20px;
+                }
+                .e-post2 {
+                    flex:1;
+                    background-image:url("imgs/fried 16.jpg");
+                    background-position:center;
+                    background-repeat:no-repeat;
+                    background-attachment:scroll;
+                    background-size:cover;
+                    height:250px;
+                    border-radius:6px;
+                    box-shadow:0px 6px whitesmoke;
+                    margin:20px;
+                }
+                h3 {
+                    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    padding:35px;
+                    font-size:larger;
+                }
+                .spec-bttn {
+                    width:120px;
+                    background-color:black;
+                    border:1px solid white;
+                    position:relative;
+                    top:200px;
+                    left:80px;
+                    opacity:0.5;
+                    color:white;
+                    padding:8px;
+                    border-radius:30px;
+                    cursor:pointer;
+                    margin-left:10px;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:all 0.78s ease-in;
+                }
+                .spec-bttn:hover {
+                    background-color:white;
+                    color:black;
+                }
+                .callup--bttn1 {
+                    width:300px;
+                    background-color:black;
+                    border:1px solid white;
+                    position:relative;
+                    top:550px;
+                    left:150px;
+                    opacity:0.5;
+                    color:white;
+                    padding:12px;
+                    border-radius:30px;
+                    cursor:pointer;
+                    margin-left:10px;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:all 0.78s ease-in;
+                }
+                .callup--bttn1:hover {
+                    background-color:white;
+                    color:black;
+                }
+                .callup--bttn2 {
+                    width:300px;
+                    background-color:black;
+                    border:1px solid white;
+                    position:relative;
+                    top:250px;
+                    left:150px;
+                    opacity:0.5;
+                    color:white;
+                    padding:12px;
+                    border-radius:30px;
+                    cursor:pointer;
+                    margin-left:10px;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:all 0.78s ease-in;
+                }
+                .callup--bttn2:hover {
+                    background-color:white;
+                    color:black;
+                }
+                /*our dishes service segment*/
+                .our-dishes {
+                    display:flex;
+                    justify-content:space-between;
+                    align-items:center;
+                    column-gap:50px;
+                    background-color:white;
+                }
+                .dividend {
+                    flex:1;
+                    padding: 20px;
+                }
+                .food {
+                    height:40px;
+                    padding:6px;
+                }
+                .head-up {
+                    font-family:Verdana, Geneva, Tahoma, sans-serif;
+                    font-size:20px;
+                    color:navy;
+                    font-style:oblique;
+                }
+                #service {
+                    width:200px;
+                    background-color:gainsboro;
+                    border:1px solid black;
+                    opacity:0.5;
+                    color:black;
+                    padding:10px 8px;
+                    font-size:20px;
+                    border-radius:30px;
+                    cursor:pointer;
+                    margin:50px 0px 20px 15px;
+                    font-family:'Times New Roman', Times, serif;
+                    transition:all 0.78s ease-in;
+                }
+                /*new segment gallery*/
+                .img-gallery {
+                    display:flex;
+                    flex-wrap:wrap;
+                    justify-content:space-evenly;
+                    align-items:center;
+                    row-gap:30px;
+                    background-color:white;
+                }
+                .gallery {
+                    width:350px;
+                    height:350px;
+                    padding:5px;
+                    border-radius:50%;
+                }
+            #Advert-text {
+                flex:1;
+                text-align:center;
+                font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                font-size:30px;
+                color:black;
+                font-weight:500px;
+                margin:30px 0px;
+                padding:8px;
+            }
+            /*new segment tasty*/
+            #tasty {
+                display:flex;
+                flex-direction:column;
+                align-items:center;
+                background-color:white;
+                margin:50px 0px;
+                padding:10px;
+            }
+            .dif-text > h4, p {
+                text-align:center;
+                color:black;
+                font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+                text-justify:inter-word;
+            }
+            .dif-text {
+                width:50%;
+            }
+            #embody-img {
+                display:flex;
+                background-color:white;
+                justify-content:space-between;
+                align-items:center;
+                width:100%;
+                padding:10px;
+                column-gap:20px;
+            }
+            .sole {
+                flex:1;
+            }
+            .img__1 {
+                background-image:url("imgs/fried 11.jpg");
+                background-position:center;
+                background-repeat:no-repeat;
+                background-size:cover;
+                background-attachment:scroll;
+                width:500px;
+                height:400px;
+            }
+            .img__2 {
+                background-image:url("imgs/fried 1.jpg");
+                background-position:center;
+                background-repeat:no-repeat;
+                background-size:cover;
+                background-attachment:scroll;
+                width:500px;
+                height:400px
+            }
+            .mytaste {
+                width:150px;
+                background-color:black;
+                border:1px solid white;
+                position:relative;
+                top:320px;
+                left:50px;
+                opacity:0.5;
+                color:white;
+                padding:8px;
+                border-radius:30px;
+                cursor:pointer;
+                font-family:'Times New Roman', Times, serif;
+                transition:all 0.78s ease-in;
+            }
+            .mytaste:hover {
+                background-color:white;
+                color:black;
+                border:1px solid black;
+            }
+            .Aboutus {
+                display:flex;
+                align-items:center;
+                background-image:url("imgs/fried 18.jpg");
+                background-position:center;
+                background-repeat:no-repeat;
+                background-attachment:scroll;
+                background-size:cover;
+                width: 95%;
+                height:600px;
+                padding:20px;
+                position:absolute;
+                left:40px;
+
+            }
+            /*new segment aboutus*/
+            #adjust-box {
+                width:100%;
+                padding:0px 50px;
+            }
+            #adjust-box > h4, p {
+                text-align:center;
+            }
+            #left-top {
+                align-self:flex-start;
+            }
+            #right-bottom {
+                align-self:flex-end;
+            }
+
+            
+        </style>
+        </head>
+        <body>
+            <!--our body include header-->
+            <div class="body-container">
+                <header>
+                    <img src="imgs/reddit.svg" alt="logo" id="logo-img">
+                    <nav>
+                        <a href="#">Home</a>
+                        <a href="#">About</a>
+                        <a href="#">Address</a>
+                    </nav>
+                    <a href="#"><button>Book a free call</button></a>
+                   
+                </header>
+                <!--new section container-->
+                <div class="flex-container">
+                    <div class="flex-item">
+                       <h1>
+                         Taste that speak volumes without saying a word
+                       </h1>
+                      <p id="design-text">
+                          Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+                          Modi animi molestiae, ab accusamus aliquam voluptatibus.
+                      </p>
+                      <div id="smallbox">
+                          <a href="#"><button>Book a free call</button></a>
+                          <a href="#"><button id="design-bttn">Explore More</button></a>
+                      </div>
+                    </div>
+                    <div class="flex-item">
+                        <div class="small-pic">
+                            <img src="imgs/fried 4.jpg" alt="smallpicture" class="card-img">
+                            <p class="label-text">
+                                Lorem ipsum dolor sit amet consectetur.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-item">
+                        <div class="small-pic">
+                            <img src="imgs/fried 1.jpg" alt="smallpicture" class="card-img">
+                            <p class="label-text">
+                                Lorem ipsum dolor sit amet consectetur.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex-item">
+                        <div class="small-pic">
+                            <img src="imgs/fried 13.jpg" alt="smallpicture" class="card-img">
+                            <p class="label-text">
+                                Lorem ipsum dolor sit amet consectetur.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!--our social links-->
+            <div class="social-container">
+                <div class="social-item">
+                   <a href="#"><img src="imgs/square-google-plus.svg" alt="Google" class="social-id"></a> 
+                </div>
+                <div class="social-item">
+                    <a href="#"><img src="imgs/square-facebook.svg" alt="Facebook" class="social-id"></a>
+                </div>
+                <div class="social-item">
+                    <a href="#"><img src="imgs/square-instagram.svg" alt="Instagram" class="social-id"></a>
+                </div>
+                <div class="social-item">
+                    <a href="#"><img src="imgs/square-threads.svg" alt="Threads" class="social-id"></a>
+                </div>
+                <div class="social-item">
+                    <a href="#"><img src="imgs/square-x-twitter.svg" alt="Twitter" class="social-id"></a>
+                </div>
+            
+            </div>
+            <!--our dishes showcasing-->
+            <div class="marketing-post">
+                <div class="each-post">
+                    <h3>What is looklike for real!</h3>
+                    <div id="Abk-swallow">
+                        <a href="#"><button class="callup--bttn1">Order</button></a>
+                    </div>
+                </div>
+                <div class="each-post">
+                    <p class="long-text">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+                        Esse maiores ducimus doloremque autem, tenetur, itaque asperiores 
+                        quae vero nihil voluptatibus doloribus magnam expedita? Possimus, quos. 
+                        Sapiente atque molestiae deleniti corrupti, 
+                        quam rerum quidem suscipit in, minus labore reprehenderit illum ipsum.
+                    </p>
+                    <div id="skl-swallow">
+                        <a href="#"><button class="callup--bttn2">Order your favourite!</button></a>
+                    </div>
+                    <div class="inside-epost">
+                        <div class="e-post1">
+                            <a href="#"><button class="spec-bttn">Like it!</button></a>
+                        </div>
+                        <div class="e-post2">
+                            <a href="#"><button class="spec-bttn">Like it!</button></a>
+                        </div>
+                    </div>
+                </div>
+
+                
+            </div>
+            <!--our dishes  service section-->
+             <button id="service">Our dishes!</button>
+            <div class="our-dishes">
+               
+                <div class="dividend">
+                    <img src="imgs/wine-bottle.svg" alt="wine-bottle" class="food">
+                    <h4 class="head-up">Relax food</h4>
+                    <p class="About-dish">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing 
+                        elit. Laborum explicabo rerum sed nisi,
+                         maiores quas quam nulla fuga magni porro, quia in quae voluptates est!
+                    </p>
+                </div>
+                <div class="dividend"> 
+                    <img src="imgs/plate-wheat.svg" alt="plate-wheat" class="food">
+                    <h4 class="head-up">Belle full</h4>
+                    <p class="About-dish">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing 
+                        elit. Laborum explicabo rerum sed nisi,
+                         maiores quas quam nulla fuga magni porro, quia in quae voluptates est!
+                    </p>
+                </div>
+                <div class="dividend">
+                    <img src="imgs/bowl-food.svg" alt=" food" class="food">
+                    <h4 class="head-up">Small Chops</h4>
+                    <p class="About-dish">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing 
+                        elit. Laborum explicabo rerum sed nisi,
+                         maiores quas quam nulla fuga magni porro, quia in quae voluptates est!
+                    </p>
+                </div>
+            </div>
+            <!--new section gallery-->
+            <h4 id="Advert-text">
+                We give best taste you hardly had in your live times
+            </h4>
+            <div class="img-gallery">
+                <img src="imgs/fried 1.jpg" alt="food-1" class="gallery">
+                <img src="imgs/fried 18.jpg" alt="food-2" class="gallery">
+                <img src="imgs/fried 10.jpg" alt="food-3" class="gallery">
+                <img src="imgs/fried 17.jpg" alt="food-4" class="gallery">
+                <img src="imgs/fried 4.jpg" alt="food-5" class="gallery">
+                <img src="imgs/fried 5.jpg" alt="food-6" class="gallery">
+            </div>
+            <!--new section tasty-->
+            <div id="tasty">
+                <div class="dif-text">
+                    <h4>Taste that give you undaunt memories</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus illum exercitationem ipsam, 
+                        autem expedita quis non accusamus quo earum ullam consectetur fuga dignissimos nihil odio soluta 
+                        unde eveniet nulla consequuntur.
+                    </p>
+                </div>
+                <div id="embody-img">
+                  <div class="sole img__1">
+                      <a href="#"><button class="mytaste">Best taste</button></a>
+                  </div>
+                  <div class="sole img__2">
+                      <a href="#"><button class="mytaste">Best taste</button></a>
+                  </div>
+               </div>
+            </div>
+            <!--new section aboutus-->
+            <div id="adjust-box">
+                <h4>About us</h4>
+                <p>
+                  reiciendis officiis, nesciunt officia in recusandae omnis vel corporis deserunt libero? Accusamus autem a culpa quos aperiam, quo eaque exercitationem 
+                 labore. Aut aliquam architecto perferendis blanditiis praesentium maiores, minus provident, rerum autem tenetur accusamus assumenda? Dolorem impedit distinctio 
+                 quos? Dolore accusamus id omnis et, commodi minus earum assumenda at ratione atque, a, placeat similique. Sint, accusantium inventore quia aliquam distinctio
+                  a magni, rerum deserunt odit dignissimos sunt assumenda quas praesentium repudiandae nulla, 
+                 deleniti ab esse beatae. Ut aut consectetur inventore ex! Esse, facere pariatur.
+                </p>
+            </div>
+            <div class="Aboutus">
+                <div id="left-top">
+                    <h1>Lorem ipsum dolor sit amet consectetur</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, laudantium voluptates non expedita et, 
+                        obcaecati sunt accusantium, esse accusamus facilis minus vitae unde odio laborum eos quidem deleniti placeat! 
+                        Magnam mollitia nesciunt laudantium earum provident consequuntur 
+                        tempora corrupti! Molestias, eum temporibus natus sapiente ea nisi dignissimos. Error dolorum quis est!
+                    </p>
+                </div>
+                <div id="right-bottom">
+                    <h1>Lorem ipsum dolor sit amet consectetur</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, laudantium voluptates non expedita et, 
+                        obcaecati sunt accusantium, esse accusamus facilis minus vitae unde odio laborum eos quidem deleniti placeat! 
+                        Magnam mollitia nesciunt laudantium earum provident consequuntur 
+                        tempora corrupti! Molestias, eum temporibus natus sapiente ea nisi dignissimos. Error dolorum quis est!
+                    </p>
+                </div>
+            </div>
+        </body>
+        
+    </html>

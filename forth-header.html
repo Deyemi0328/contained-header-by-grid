@@ -1,0 +1,95 @@
+<Doctype html>
+    <html lang="en">
+        <head>
+            <title>
+                Gridlayout for Header
+            </title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width" initial-scale="1.0">
+            <style>
+                header {
+                    display:grid;
+                    grid-template-columns:200px 1fr 100px;
+                    align-content:center;
+                    justify-content:center;
+                    background-color:rgb(94, 46, 46);
+                    /*column-gap:100px;*/
+                }
+                nav {
+                    padding:5px 8px;
+                    align-self:center;
+                }
+                nav a {
+                    color:white;
+                    text-decoration:none;
+                    margin-left:30px;
+                    padding:5px;
+                    transition: color, padding, 1.23s ease-in;
+                }
+                a:hover {
+                    color:black;
+
+                }
+                img {
+                    align-self:center;
+                    margin-left:30px;
+                    height:30px;
+                    cursor:pointer;
+                }
+                .dropdown-bttn {
+                    height:50px;
+                    cursor:pointer;
+                }
+                 .dropdown {
+                    align-self:center;
+                    position:relative;
+                    display:inline-block;
+                }
+                .dropdown-content {
+                    background-color:rgb(87, 85, 85);
+                    min-width:50px;
+                    position:absolute;
+                    top:100%;
+                    left:25%;
+                    border:1px solid black;
+                    display:none;
+                    box-shadow:0px 1px 2px 1px rgb(7, 7, 8);
+                }
+                .dropdown-content a {
+                    display:block;
+                    text-decoration:none;
+                    color:black;
+                    padding:8px 6px;
+                }
+                .dropdown-content a:hover {
+                    background-color:white;
+                }
+                .dropdown:hover .dropdown-content {
+                    display:block;
+                }
+
+            </style>
+        </head>
+        <body>
+            <header>
+                <img src="" alt="logo">
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">About-us</a>
+                    <a href="#">Address</a>
+                    <a href="#">Next-page</a>
+                    <a href="#">Contact-us</a>
+                </nav>
+                <div class="dropdown">
+                    <img src="imgs/rectangle-list.svg" alt="Dropdown-ig" class="dropdown-bttn">
+                    <div class="dropdown-content">
+                        <a href="#">Home</a>
+                        <a href="#">product</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Address</a>
+                    </div>
+                </div>
+            </header>
+        </body>
+        
+    </html>

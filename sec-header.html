@@ -1,0 +1,77 @@
+<Doctype html>
+    <html lang="en">
+        <head>
+            <title>
+                Gridlayout for Header
+            </title>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width" initial-scale="1.0">
+            <style>
+                *{
+                    box-sizing:border-box;
+                }
+                header {
+                    display:grid;
+                    grid-template-columns:repeat(3, 1fr);
+                    background-color:brown;
+                    column-gap:40px;
+                    width:100%;
+                   /* align-content:center;
+                    justify-content:center;*/
+                }
+                 a {
+                    text-decoration:none;
+                    color:black;
+                    margin-left:20px;
+                    font-family:Verdana, Geneva, Tahoma, sans-serif;
+                    transition: all 0.38s ease-out;
+                }
+                 a:hover {
+                    color:white;
+                    padding:4px;
+                 }
+                 div {
+                    align-content:center;
+                    padding:20px;
+                }
+                 img {
+                    align-content:center;
+                    padding:20px;
+                }
+                 nav {
+                    align-content:center;
+                    padding:20px;
+                }
+                 button {
+                    border-radius:9px;
+                    border:1px solid black;
+                    background-color:black;
+                    color:white;
+                    padding:8px 6px;
+                    font-family:Verdana, Geneva, Tahoma, sans-serif;
+                    font-size:12px;
+                    transition:padding,color, background-color, 1.58s ease;
+                }
+                 button:hover{
+                    color:black;
+                    background-color:red;
+                }
+
+            </style>
+        </head>
+        <body>
+            <header>
+                <div>
+                    <a href="#"><button>Contact-us</button></a>
+                </div>
+                    <img src="" alt="logo">
+                    <nav>
+                        <a href="#">Home</a>
+                        <a href="#">About-us</a>
+                        <a href="#">Address</a>
+                        <a href="#">Product</a>
+                    </nav>
+            </header>
+        </body>
+        
+    </html>
